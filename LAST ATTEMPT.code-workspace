@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../pharma-master/pharma-master"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "LAST ATTEMPT"
+	}
+}
